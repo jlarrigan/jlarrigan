@@ -12,6 +12,6 @@ I've been building software for 20 years: Myspace infrastructure, CTO at Tagboar
 ## Writing and coaching
 
 - **[No Default Settings](https://nodefaultsettings.substack.com)**: essays on building with AI, ADHD, fatherhood, and skipping the defaults.
-- I coach engineers on systems design and the jump into leadership: [jordanlarrigan.com](https://www.jordanlarrigan.com)
+- I coach engineers on systems design and the jump into leadership: [Coaching](https://adplist.org/mentors/jordan-larrigan)
 
 Most of my product code lives in private repos; the public pieces land here as they're ready to share.

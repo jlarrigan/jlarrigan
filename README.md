@@ -7,7 +7,7 @@ I've been building software for 20 years: Myspace infrastructure, CTO at Tagboar
 - **[Varnish](https://github.com/jlarrigan/varnish)**: runnable engineering audit playbooks for Claude Code. Install it, then `/varnish reliability` any repo. The finishing coat for shipped code.
 - **[NeuroSpicy](https://neurospicy.sh)**: energy and mood tracking built for ADHD brains. Ten-second check-ins, pattern detection, burnout forecasts. iOS and Android.
 - **[How NeuroSpicy actually runs](https://varnishlabs.io/systems/neurospicy)**: an interactive systems-design tour of the app's real architecture, structured like an interview answer. Drag the slider to 1M users and watch what redlines first.
-- **[How I Claude](https://how-i-claude.vercel.app)**: a plain-language walkthrough of how I actually build with Claude Code.
+- **[CASUX Evaluator](https://github.com/jlarrigan/casux-evaluator)**: user-tests a chatbot without users, built with CASUX author Lawal Ibrahim Dutsinma Faruk. Simulated customers hold 50 conversations with your bot, it scores nine UX dimensions, and it writes the prompt fixes. Rerun it, and it tells you whether the fix worked or was noise.
 
 ## Writing and coaching
 
